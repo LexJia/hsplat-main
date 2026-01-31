@@ -1,0 +1,28 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.8/include",
+                "${workspaceFolder}/hsplat/cuda/csrc",
+                "E:/Anaconda/envs/gaussian4CGH/lib/site-packages/torch/include",
+                "E:/Anaconda/envs/gaussian4CGH/lib/site-packages/torch/include/torch/csrc/api/include",
+                "E:/Anaconda/envs/gaussian4CGH/Include"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE",
+                "__CUDACC__",
+                "_WIN64"
+            ],
+            "windowsSdkVersion": "10.0.22621.0",
+            "compilerPath": "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.8/bin/nvcc.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-msvc-x64"
+        }
+    ],
+    "version": 4
+}
